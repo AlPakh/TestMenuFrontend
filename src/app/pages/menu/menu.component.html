@@ -1,0 +1,45 @@
+<div class="header">
+    <p>
+        <a routerLink="/">Назад</a>
+    </p>
+
+    <p>|</p>
+
+    <p>
+        Заказ: {{ activeMenu?.title }}
+    </p>
+
+    <p>|</p>
+
+    <p>
+        Выбрано: {{ selectedCount }}
+    </p>
+
+    <p>|</p>
+
+    <p>
+        Сумма: {{ selectedTotal }}
+    </p>
+</div>
+
+<div class="menu">
+    <p>
+        <label>
+            Категория:
+            <select [value]="menuId" (change)="onListChange($any($event.target).value)">
+                <option *ngFor="let m of menus" [value]="m.id">
+                    {{ m.title }}
+                </option>
+            </select>
+        </label>
+    </p>
+
+    <div>
+        <p *ngFor="let item of items">
+            <label>
+                <input type="checkbox" [checked]="item.checked" (change)="toggle(item, $any($event.target).checked)" />
+                {{ item.label }} - {{ item.value }}
+            </label>
+        </p>
+    </div>
+</div>

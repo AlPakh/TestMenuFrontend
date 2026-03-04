@@ -1,0 +1,19 @@
+.header {
+    margin: 0;
+    padding: 0.9em;
+    display: flex;
+    gap: 1em;
+    font-size: 2rem;
+    border-style: solid;
+
+}
+
+p {
+    margin: 0;
+}
+
+.menu {
+    margin-top: 1em;
+    padding: 0.9em;
+    font-size: 1.2rem;
+}
